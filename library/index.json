@@ -1,0 +1,408 @@
+[
+ {
+  "id": "boof-e-kour",
+  "title": "بوف کور",
+  "author": "صادق هدایت",
+  "form": "رمان",
+  "words": 27118
+ },
+ {
+  "id": "zende-be-gur",
+  "title": "زنده به گور",
+  "author": "صادق هدایت",
+  "form": "داستان کوتاه",
+  "words": 24541
+ },
+ {
+  "id": "parvin",
+  "title": "پروین دختر ساسان",
+  "author": "صادق هدایت",
+  "form": "نمایشنامه",
+  "words": 9231
+ },
+ {
+  "id": "se-ghatre-khun",
+  "title": "سه قطره خون",
+  "author": "صادق هدایت",
+  "form": "داستان کوتاه",
+  "words": 32983
+ },
+ {
+  "id": "sayeh-roshan",
+  "title": "سایه روشن",
+  "author": "صادق هدایت",
+  "form": "داستان کوتاه",
+  "words": 35744
+ },
+ {
+  "id": "alaviyeh-khanom",
+  "title": "علویه خانم",
+  "author": "صادق هدایت",
+  "form": "رمان",
+  "words": 10675
+ },
+ {
+  "id": "maziar",
+  "title": "مازیار",
+  "author": "صادق هدایت",
+  "form": "نمایشنامه",
+  "words": 33270
+ },
+ {
+  "id": "vagh-vagh-sahab",
+  "title": "وغ‌وغ ساهاب",
+  "author": "صادق هدایت و مسعود فرزاد",
+  "form": "طنز",
+  "words": 26195
+ },
+ {
+  "id": "sag-e-velgard",
+  "title": "سگ ولگرد",
+  "author": "صادق هدایت",
+  "form": "داستان کوتاه",
+  "words": 34244
+ },
+ {
+  "id": "karnameh-ardeshir",
+  "title": "زند وهومن یسن و کارنامهٔ اردشیر بابکان",
+  "author": "صادق هدایت",
+  "form": "افسانه",
+  "words": 54138
+ },
+ {
+  "id": "haji-agha",
+  "title": "حاجی آقا",
+  "author": "صادق هدایت",
+  "form": "رمان",
+  "words": 32503
+ },
+ {
+  "id": "afsane-afarinesh",
+  "title": "افسانهٔ آفرینش",
+  "author": "صادق هدایت",
+  "form": "نمایشنامه",
+  "words": 4388
+ },
+ {
+  "id": "gorouh-e-mahkumin",
+  "title": "گروه محکومین و پیام کافکا",
+  "author": "فرانتس کافکا، ترجمهٔ صادق هدایت",
+  "form": "داستان کوتاه",
+  "words": 26273
+ },
+ {
+  "id": "masakh",
+  "title": "مسخ",
+  "author": "فرانتس کافکا، ترجمهٔ صادق هدایت",
+  "form": "رمان",
+  "words": 19924
+ },
+ {
+  "id": "neveshteha-ye-parakande",
+  "title": "نوشته‌های پراکنده",
+  "author": "صادق هدایت",
+  "form": "مجموعه",
+  "words": 126510
+ },
+ {
+  "id": "toop-e-morvari",
+  "title": "توپ مرواری",
+  "author": "صادق هدایت",
+  "form": "طنز",
+  "words": 32498
+ },
+ {
+  "id": "al-besat",
+  "title": "البعثة الاسلامیة الی البلاد الافرنجیة",
+  "author": "صادق هدایت",
+  "form": "طنز",
+  "words": 25669
+ },
+ {
+  "id": "chand-dastan",
+  "title": "چند داستان",
+  "author": "صادق هدایت",
+  "form": "داستان کوتاه",
+  "words": 22254
+ },
+ {
+  "id": "gerakus",
+  "title": "گراکوس شکارچی و داستان‌های دیگر",
+  "author": "ترجمهٔ صادق هدایت",
+  "form": "داستان کوتاه",
+  "words": 25357
+ },
+ {
+  "id": "dandil",
+  "title": "دندیل",
+  "author": "غلامحسین ساعدی",
+  "form": "داستان کوتاه",
+  "words": 20609
+ },
+ {
+  "id": "tars-o-larz",
+  "title": "ترس و لرز",
+  "author": "غلامحسین ساعدی",
+  "form": "داستان کوتاه",
+  "words": 36780
+ },
+ {
+  "id": "gur-o-gahvare",
+  "title": "گور و گهواره",
+  "author": "غلامحسین ساعدی",
+  "form": "داستان کوتاه",
+  "words": 36389
+ },
+ {
+  "id": "khaneha-ye-shahr-e-rey",
+  "title": "خانه‌های شهر ری",
+  "author": "غلامحسین ساعدی",
+  "form": "رمان",
+  "words": 9780
+ },
+ {
+  "id": "tup",
+  "title": "توپ",
+  "author": "غلامحسین ساعدی",
+  "form": "رمان",
+  "words": 36585
+ },
+ {
+  "id": "gharibe-dar-shahr",
+  "title": "غریبه در شهر",
+  "author": "غلامحسین ساعدی",
+  "form": "رمان",
+  "words": 50117
+ },
+ {
+  "id": "tatar-e-khandan",
+  "title": "تاتار خندان",
+  "author": "غلامحسین ساعدی",
+  "form": "رمان",
+  "words": 83062
+ },
+ {
+  "id": "kalate-nan",
+  "title": "کلاته نان",
+  "author": "غلامحسین ساعدی",
+  "form": "افسانه",
+  "words": 3930
+ },
+ {
+  "id": "gav",
+  "title": "گاو",
+  "author": "غلامحسین ساعدی",
+  "form": "فیلم‌نامه",
+  "words": 13733
+ },
+ {
+  "id": "fasl-e-gostakhi",
+  "title": "فصل گستاخی",
+  "author": "غلامحسین ساعدی",
+  "form": "فیلم‌نامه",
+  "words": 16222
+ },
+ {
+  "id": "chub-be-dast-ha",
+  "title": "چوب‌به‌دست‌های ورزیل",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 10153
+ },
+ {
+  "id": "ay-bikolah",
+  "title": "آی بی‌کلاه، آی باکلاه",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 13562
+ },
+ {
+  "id": "panj-namayeshname",
+  "title": "پنج نمایشنامه از انقلاب مشروطیت",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 26507
+ },
+ {
+  "id": "behtarin-baba",
+  "title": "بهترین بابای دنیا",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 11064
+ },
+ {
+  "id": "khane-roshani",
+  "title": "خانه روشنی",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 20940
+ },
+ {
+  "id": "dikte-o-zaviye",
+  "title": "دیکته و زاویه",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 10526
+ },
+ {
+  "id": "parvarbandan",
+  "title": "پرواربندان",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 17681
+ },
+ {
+  "id": "vay-bar-maghlub",
+  "title": "وای بر مغلوب",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 12752
+ },
+ {
+  "id": "janeshin",
+  "title": "جانشین",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 13220
+ },
+ {
+  "id": "cheshm-dar-barabar",
+  "title": "چشم در برابر چشم",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 5497
+ },
+ {
+  "id": "ma-nemishenavim",
+  "title": "ما نمی‌شنویم",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 5798
+ },
+ {
+  "id": "ghalamfarsayi",
+  "title": "عاقبت قلم‌فرسایی",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 14163
+ },
+ {
+  "id": "mah-e-asal",
+  "title": "ماه عسل",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 16782
+ },
+ {
+  "id": "mar-dar-mabad",
+  "title": "مار در معبد",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 13947
+ },
+ {
+  "id": "zahhak",
+  "title": "ضحاک",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 16872
+ },
+ {
+  "id": "hengame-arayan",
+  "title": "هنگامه‌آرایان و باران",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 12904
+ },
+ {
+  "id": "lalbazi-ha",
+  "title": "لال‌بازی‌ها",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 9401
+ },
+ {
+  "id": "kalate-gol",
+  "title": "کلاته گل",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 23408
+ },
+ {
+  "id": "karbafak-ha",
+  "title": "کاربافک‌ها در سنگر",
+  "author": "غلامحسین ساعدی",
+  "form": "نمایشنامه",
+  "words": 14090
+ },
+ {
+  "id": "azadaran-e-bayal",
+  "title": "عزاداران بیل",
+  "author": "غلامحسین ساعدی",
+  "form": "داستان کوتاه",
+  "words": 42771
+ },
+ {
+  "id": "shabneshini",
+  "title": "شب‌نشینی باشکوه",
+  "author": "غلامحسین ساعدی",
+  "form": "داستان کوتاه",
+  "words": 23123
+ },
+ {
+  "id": "vahemeha",
+  "title": "واهمه‌های بی‌نام‌ونشان",
+  "author": "غلامحسین ساعدی",
+  "form": "داستان کوتاه",
+  "words": 44980
+ },
+ {
+  "id": "modir-e-madrese",
+  "title": "مدیر مدرسه",
+  "author": "جلال آل‌احمد",
+  "form": "رمان",
+  "words": 26187
+ },
+ {
+  "id": "nun-valghalam",
+  "title": "نون والقلم",
+  "author": "جلال آل‌احمد",
+  "form": "رمان",
+  "words": 47951
+ },
+ {
+  "id": "sargozasht-e-kanduha",
+  "title": "سرگذشت کندوها",
+  "author": "جلال آل‌احمد",
+  "form": "رمان",
+  "words": 15693
+ },
+ {
+  "id": "az-ranji-ke-mibarim",
+  "title": "از رنجی که می‌بریم",
+  "author": "جلال آل‌احمد",
+  "form": "داستان کوتاه",
+  "words": 22117
+ },
+ {
+  "id": "panj-dastan",
+  "title": "پنج داستان",
+  "author": "جلال آل‌احمد",
+  "form": "داستان کوتاه",
+  "words": 21782
+ },
+ {
+  "id": "sangar-o-ghomghome",
+  "title": "سنگر و قمقمه‌های خالی",
+  "author": "بهرام صادقی",
+  "form": "داستان کوتاه",
+  "words": 106122
+ },
+ {
+  "id": "malakut",
+  "title": "ملکوت",
+  "author": "بهرام صادقی",
+  "form": "رمان",
+  "words": 28477
+ }
+]
