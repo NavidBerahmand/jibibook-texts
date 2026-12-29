@@ -404,5 +404,26 @@
   "author": "بهرام صادقی",
   "form": "رمان",
   "words": 28477
+ },
+ {
+  "id": "bahar-e-omr",
+  "title": "بهار عمر",
+  "author": "محمد مسعود",
+  "form": "رمان",
+  "words": 35547
+ },
+ {
+  "id": "dar-talash-e-maash",
+  "title": "در تلاش معاش",
+  "author": "محمد مسعود",
+  "form": "رمان",
+  "words": 36205
+ },
+ {
+  "id": "golhayi-dar-jahannam",
+  "title": "گل‌هایی که در جهنم می‌روید",
+  "author": "محمد مسعود",
+  "form": "رمان",
+  "words": 32284
  }
 ]

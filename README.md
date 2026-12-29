@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۵۸ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۶۱ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 58 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 61 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -86,3 +86,6 @@
 | [پنج داستان](markdown/panj-dastan.md) | جلال آل‌احمد | داستان کوتاه | ۲۱٬۷۸۲ |
 | [سنگر و قمقمه‌های خالی](markdown/sangar-o-ghomghome.md) | بهرام صادقی | داستان کوتاه | ۱۰۶٬۱۲۲ |
 | [ملکوت](markdown/malakut.md) | بهرام صادقی | رمان | ۲۸٬۴۷۷ |
+| [بهار عمر](markdown/bahar-e-omr.md) | محمد مسعود | رمان | ۳۵٬۵۴۷ |
+| [در تلاش معاش](markdown/dar-talash-e-maash.md) | محمد مسعود | رمان | ۳۶٬۲۰۵ |
+| [گل‌هایی که در جهنم می‌روید](markdown/golhayi-dar-jahannam.md) | محمد مسعود | رمان | ۳۲٬۲۸۴ |
