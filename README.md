@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۶۷ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۶۸ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 67 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 68 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -95,3 +95,4 @@
 | [باباکوهی](markdown/babakuhi.md) | محمد حجازی | داستان کوتاه | ۱۱٬۷۴۱ |
 | [هما](markdown/homa.md) | محمد حجازی | رمان | ۴۷٬۶۹۰ |
 | [زیبا](markdown/ziba.md) | محمد حجازی | رمان | ۱۶۷٬۷۷۲ |
+| [شلوارهای وصله‌دار](markdown/shalvarha-ye-vasledar.md) | رسول پرویزی | داستان کوتاه | ۴۱٬۴۳۲ |
