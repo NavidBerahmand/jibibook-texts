@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۶۴ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۶۷ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 64 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 67 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -92,3 +92,6 @@
 | [رشک پربها](markdown/rashk-e-porbaha.md) | مرتضی مشفق کاظمی | رمان | ۲۷٬۱۹۱ |
 | [یادگار یک شب](markdown/yadgar-e-yek-shab.md) | مرتضی مشفق کاظمی | رمان | ۱۰۶٬۷۴۲ |
 | [تهران مخوف](markdown/tehran-e-makhuf.md) | مرتضی مشفق کاظمی | رمان | ۱۳۸٬۱۳۰ |
+| [باباکوهی](markdown/babakuhi.md) | محمد حجازی | داستان کوتاه | ۱۱٬۷۴۱ |
+| [هما](markdown/homa.md) | محمد حجازی | رمان | ۴۷٬۶۹۰ |
+| [زیبا](markdown/ziba.md) | محمد حجازی | رمان | ۱۶۷٬۷۷۲ |
