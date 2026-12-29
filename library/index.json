@@ -140,13 +140,6 @@
   "words": 20609
  },
  {
-  "id": "tars-o-larz",
-  "title": "ترس و لرز",
-  "author": "غلامحسین ساعدی",
-  "form": "داستان کوتاه",
-  "words": 36780
- },
- {
   "id": "gur-o-gahvare",
   "title": "گور و گهواره",
   "author": "غلامحسین ساعدی",
@@ -168,32 +161,11 @@
   "words": 36585
  },
  {
-  "id": "gharibe-dar-shahr",
-  "title": "غریبه در شهر",
-  "author": "غلامحسین ساعدی",
-  "form": "رمان",
-  "words": 50117
- },
- {
-  "id": "tatar-e-khandan",
-  "title": "تاتار خندان",
-  "author": "غلامحسین ساعدی",
-  "form": "رمان",
-  "words": 83062
- },
- {
   "id": "kalate-nan",
   "title": "کلاته نان",
   "author": "غلامحسین ساعدی",
   "form": "افسانه",
   "words": 3930
- },
- {
-  "id": "gav",
-  "title": "گاو",
-  "author": "غلامحسین ساعدی",
-  "form": "فیلم‌نامه",
-  "words": 13733
  },
  {
   "id": "fasl-e-gostakhi",
@@ -203,46 +175,11 @@
   "words": 16222
  },
  {
-  "id": "chub-be-dast-ha",
-  "title": "چوب‌به‌دست‌های ورزیل",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 10153
- },
- {
-  "id": "ay-bikolah",
-  "title": "آی بی‌کلاه، آی باکلاه",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 13562
- },
- {
-  "id": "panj-namayeshname",
-  "title": "پنج نمایشنامه از انقلاب مشروطیت",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 26507
- },
- {
   "id": "behtarin-baba",
   "title": "بهترین بابای دنیا",
   "author": "غلامحسین ساعدی",
   "form": "نمایشنامه",
   "words": 11064
- },
- {
-  "id": "khane-roshani",
-  "title": "خانه روشنی",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 20940
- },
- {
-  "id": "dikte-o-zaviye",
-  "title": "دیکته و زاویه",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 10526
  },
  {
   "id": "parvarbandan",
@@ -252,32 +189,11 @@
   "words": 17681
  },
  {
-  "id": "vay-bar-maghlub",
-  "title": "وای بر مغلوب",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 12752
- },
- {
-  "id": "janeshin",
-  "title": "جانشین",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 13220
- },
- {
   "id": "cheshm-dar-barabar",
   "title": "چشم در برابر چشم",
   "author": "غلامحسین ساعدی",
   "form": "نمایشنامه",
   "words": 5497
- },
- {
-  "id": "ma-nemishenavim",
-  "title": "ما نمی‌شنویم",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 5798
  },
  {
   "id": "ghalamfarsayi",
@@ -294,20 +210,6 @@
   "words": 16782
  },
  {
-  "id": "mar-dar-mabad",
-  "title": "مار در معبد",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 13947
- },
- {
-  "id": "zahhak",
-  "title": "ضحاک",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 16872
- },
- {
   "id": "hengame-arayan",
   "title": "هنگامه‌آرایان و باران",
   "author": "غلامحسین ساعدی",
@@ -322,32 +224,11 @@
   "words": 9401
  },
  {
-  "id": "kalate-gol",
-  "title": "کلاته گل",
-  "author": "غلامحسین ساعدی",
-  "form": "نمایشنامه",
-  "words": 23408
- },
- {
   "id": "karbafak-ha",
   "title": "کاربافک‌ها در سنگر",
   "author": "غلامحسین ساعدی",
   "form": "نمایشنامه",
   "words": 14090
- },
- {
-  "id": "azadaran-e-bayal",
-  "title": "عزاداران بیل",
-  "author": "غلامحسین ساعدی",
-  "form": "داستان کوتاه",
-  "words": 42771
- },
- {
-  "id": "shabneshini",
-  "title": "شب‌نشینی باشکوه",
-  "author": "غلامحسین ساعدی",
-  "form": "داستان کوتاه",
-  "words": 23123
  },
  {
   "id": "vahemeha",

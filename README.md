@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۷۱ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۵۴ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 71 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 54 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -48,36 +48,19 @@
 | [چند داستان](markdown/chand-dastan.md) | صادق هدایت | داستان کوتاه | ۲۲٬۲۵۴ |
 | [گراکوس شکارچی و داستان‌های دیگر](markdown/gerakus.md) | ترجمهٔ صادق هدایت | داستان کوتاه | ۲۵٬۳۵۷ |
 | [دندیل](markdown/dandil.md) | غلامحسین ساعدی | داستان کوتاه | ۲۰٬۶۰۹ |
-| [ترس و لرز](markdown/tars-o-larz.md) | غلامحسین ساعدی | داستان کوتاه | ۳۶٬۷۸۰ |
 | [گور و گهواره](markdown/gur-o-gahvare.md) | غلامحسین ساعدی | داستان کوتاه | ۳۶٬۳۸۹ |
 | [خانه‌های شهر ری](markdown/khaneha-ye-shahr-e-rey.md) | غلامحسین ساعدی | رمان | ۹٬۷۸۰ |
 | [توپ](markdown/tup.md) | غلامحسین ساعدی | رمان | ۳۶٬۵۸۵ |
-| [غریبه در شهر](markdown/gharibe-dar-shahr.md) | غلامحسین ساعدی | رمان | ۵۰٬۱۱۷ |
-| [تاتار خندان](markdown/tatar-e-khandan.md) | غلامحسین ساعدی | رمان | ۸۳٬۰۶۲ |
 | [کلاته نان](markdown/kalate-nan.md) | غلامحسین ساعدی | افسانه | ۳٬۹۳۰ |
-| [گاو](markdown/gav.md) | غلامحسین ساعدی | فیلم‌نامه | ۱۳٬۷۳۳ |
 | [فصل گستاخی](markdown/fasl-e-gostakhi.md) | غلامحسین ساعدی | فیلم‌نامه | ۱۶٬۲۲۲ |
-| [چوب‌به‌دست‌های ورزیل](markdown/chub-be-dast-ha.md) | غلامحسین ساعدی | نمایشنامه | ۱۰٬۱۵۳ |
-| [آی بی‌کلاه، آی باکلاه](markdown/ay-bikolah.md) | غلامحسین ساعدی | نمایشنامه | ۱۳٬۵۶۲ |
-| [پنج نمایشنامه از انقلاب مشروطیت](markdown/panj-namayeshname.md) | غلامحسین ساعدی | نمایشنامه | ۲۶٬۵۰۷ |
 | [بهترین بابای دنیا](markdown/behtarin-baba.md) | غلامحسین ساعدی | نمایشنامه | ۱۱٬۰۶۴ |
-| [خانه روشنی](markdown/khane-roshani.md) | غلامحسین ساعدی | نمایشنامه | ۲۰٬۹۴۰ |
-| [دیکته و زاویه](markdown/dikte-o-zaviye.md) | غلامحسین ساعدی | نمایشنامه | ۱۰٬۵۲۶ |
 | [پرواربندان](markdown/parvarbandan.md) | غلامحسین ساعدی | نمایشنامه | ۱۷٬۶۸۱ |
-| [وای بر مغلوب](markdown/vay-bar-maghlub.md) | غلامحسین ساعدی | نمایشنامه | ۱۲٬۷۵۲ |
-| [جانشین](markdown/janeshin.md) | غلامحسین ساعدی | نمایشنامه | ۱۳٬۲۲۰ |
 | [چشم در برابر چشم](markdown/cheshm-dar-barabar.md) | غلامحسین ساعدی | نمایشنامه | ۵٬۴۹۷ |
-| [ما نمی‌شنویم](markdown/ma-nemishenavim.md) | غلامحسین ساعدی | نمایشنامه | ۵٬۷۹۸ |
 | [عاقبت قلم‌فرسایی](markdown/ghalamfarsayi.md) | غلامحسین ساعدی | نمایشنامه | ۱۴٬۱۶۳ |
 | [ماه عسل](markdown/mah-e-asal.md) | غلامحسین ساعدی | نمایشنامه | ۱۶٬۷۸۲ |
-| [مار در معبد](markdown/mar-dar-mabad.md) | غلامحسین ساعدی | نمایشنامه | ۱۳٬۹۴۷ |
-| [ضحاک](markdown/zahhak.md) | غلامحسین ساعدی | نمایشنامه | ۱۶٬۸۷۲ |
 | [هنگامه‌آرایان و باران](markdown/hengame-arayan.md) | غلامحسین ساعدی | نمایشنامه | ۱۲٬۹۰۴ |
 | [لال‌بازی‌ها](markdown/lalbazi-ha.md) | غلامحسین ساعدی | نمایشنامه | ۹٬۴۰۱ |
-| [کلاته گل](markdown/kalate-gol.md) | غلامحسین ساعدی | نمایشنامه | ۲۳٬۴۰۸ |
 | [کاربافک‌ها در سنگر](markdown/karbafak-ha.md) | غلامحسین ساعدی | نمایشنامه | ۱۴٬۰۹۰ |
-| [عزاداران بیل](markdown/azadaran-e-bayal.md) | غلامحسین ساعدی | داستان کوتاه | ۴۲٬۷۷۱ |
-| [شب‌نشینی باشکوه](markdown/shabneshini.md) | غلامحسین ساعدی | داستان کوتاه | ۲۳٬۱۲۳ |
 | [واهمه‌های بی‌نام‌ونشان](markdown/vahemeha.md) | غلامحسین ساعدی | داستان کوتاه | ۴۴٬۹۸۰ |
 | [مدیر مدرسه](markdown/modir-e-madrese.md) | جلال آل‌احمد | رمان | ۲۶٬۱۸۷ |
 | [نون والقلم](markdown/nun-valghalam.md) | جلال آل‌احمد | رمان | ۴۷٬۹۵۱ |
