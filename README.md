@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۵۴ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۵۵ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 54 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 55 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -82,3 +82,4 @@
 | [دختر سروان](markdown/dokhtar-e-sarvan.md) | الکساندر پوشکین، ترجمهٔ پرویز ناتل خانلری | رمان | ۳۹٬۹۰۳ |
 | [نیمه‌راه بهشت](markdown/nime-rah-e-behesht.md) | سعید نفیسی | رمان | ۱۰۷٬۸۰۰ |
 | [ماجراهای شرلوک هولمز](markdown/majera-haye-sherlock-holmes.md) | آرتور کانن دویل | داستان کوتاه | ۱۵۴٬۹۹۲ |
+| [شمس و طغرا](markdown/shams-o-toghra.md) | محمدباقر خسروی | رمان | ۳۰۶٬۱۶۸ |
