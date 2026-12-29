@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۵۷ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۵۸ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 57 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 58 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -85,3 +85,4 @@
 | [شمس و طغرا](markdown/shams-o-toghra.md) | محمدباقر خسروی | رمان | ۳۰۶٬۱۶۸ |
 | [جعفرخان از فرنگ آمده](markdown/jafarkhan.md) | حسن مقدم | نمایشنامه | ۶٬۷۲۶ |
 | [پریچهر](markdown/parichehr.md) | محمد حجازی | رمان | ۳۰٬۲۵۶ |
+| [فرنگیس](markdown/farangis.md) | سعید نفیسی | رمان | ۶۱٬۰۷۲ |
