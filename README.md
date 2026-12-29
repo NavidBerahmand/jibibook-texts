@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۶۱ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۶۴ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 61 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 64 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -89,3 +89,6 @@
 | [بهار عمر](markdown/bahar-e-omr.md) | محمد مسعود | رمان | ۳۵٬۵۴۷ |
 | [در تلاش معاش](markdown/dar-talash-e-maash.md) | محمد مسعود | رمان | ۳۶٬۲۰۵ |
 | [گل‌هایی که در جهنم می‌روید](markdown/golhayi-dar-jahannam.md) | محمد مسعود | رمان | ۳۲٬۲۸۴ |
+| [رشک پربها](markdown/rashk-e-porbaha.md) | مرتضی مشفق کاظمی | رمان | ۲۷٬۱۹۱ |
+| [یادگار یک شب](markdown/yadgar-e-yek-shab.md) | مرتضی مشفق کاظمی | رمان | ۱۰۶٬۷۴۲ |
+| [تهران مخوف](markdown/tehran-e-makhuf.md) | مرتضی مشفق کاظمی | رمان | ۱۳۸٬۱۳۰ |

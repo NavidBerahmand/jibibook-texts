@@ -425,5 +425,26 @@
   "author": "محمد مسعود",
   "form": "رمان",
   "words": 32284
+ },
+ {
+  "id": "rashk-e-porbaha",
+  "title": "رشک پربها",
+  "author": "مرتضی مشفق کاظمی",
+  "form": "رمان",
+  "words": 27191
+ },
+ {
+  "id": "yadgar-e-yek-shab",
+  "title": "یادگار یک شب",
+  "author": "مرتضی مشفق کاظمی",
+  "form": "رمان",
+  "words": 106742
+ },
+ {
+  "id": "tehran-e-makhuf",
+  "title": "تهران مخوف",
+  "author": "مرتضی مشفق کاظمی",
+  "form": "رمان",
+  "words": 138130
  }
 ]
