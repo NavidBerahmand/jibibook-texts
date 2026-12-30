@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۶۰ کتاب داستان فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۶۰ کتاب فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 60 Persian works of fiction, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 60 Persian books, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
