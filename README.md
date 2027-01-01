@@ -92,7 +92,7 @@
 | [سرگذشت حاجی‌بابای اصفهانی](markdown/haji-baba.md) | جیمز موریه، ترجمهٔ میرزا حبیب اصفهانی | رمان | ۱۱۴٬۴۵۸ |
 | [شب‌های روشن](markdown/shabha-ye-roshan.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۷٬۶۷۴ |
 | [یک اتفاق مسخره](markdown/yek-ettefagh-e-maskhare.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۸٬۶۱۱ |
-| [بانوی میزبان](markdown/banu-ye-mizban.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۲۶٬۴۷۰ |
+| [بانوی میزبان](markdown/banu-ye-mizban.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۲۶٬۶۸۰ |
 | [بیابان](markdown/biaban.md) | آنتون چخوف، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۳۲٬۳۹۹ |
 | [مردن](markdown/mordan.md) | آرتور شنیتسلر، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۲۶٬۸۱۷ |
 | [عصیان](markdown/osyan.md) | یوزف روت، ترجمهٔ Claude Opus 5.6 | رمان | ۳۰٬۲۳۴ |
