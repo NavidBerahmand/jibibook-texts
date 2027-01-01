@@ -95,4 +95,4 @@
 | [بانوی میزبان](markdown/banu-ye-mizban.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۲۶٬۴۷۰ |
 | [بیابان](markdown/biaban.md) | آنتون چخوف، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۳۲٬۴۷۸ |
 | [مردن](markdown/mordan.md) | آرتور شنیتسلر، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۲۷٬۷۲۳ |
-| [عصیان](markdown/osyan.md) | یوزف روت، ترجمهٔ Claude Opus 5.6 | رمان | ۲۹٬۷۸۹ |
+| [عصیان](markdown/osyan.md) | یوزف روت، ترجمهٔ Claude Opus 5.6 | رمان | ۲۹٬۷۸۸ |
