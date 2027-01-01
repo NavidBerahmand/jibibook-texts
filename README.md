@@ -90,7 +90,7 @@
 | [فرنگیس](markdown/farangis.md) | سعید نفیسی | رمان | ۶۱٬۰۷۲ |
 | [صادق ممقلی، داروغهٔ اصفهان](markdown/darughe-ye-esfahan.md) | کاظم مستعان‌السلطان | رمان | ۳۵٬۷۴۹ |
 | [سرگذشت حاجی‌بابای اصفهانی](markdown/haji-baba.md) | جیمز موریه، ترجمهٔ میرزا حبیب اصفهانی | رمان | ۱۱۴٬۴۵۸ |
-| [شب‌های روشن](markdown/shabha-ye-roshan.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۸٬۱۸۴ |
+| [شب‌های روشن](markdown/shabha-ye-roshan.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۷٬۶۷۴ |
 | [یک اتفاق مسخره](markdown/yek-ettefagh-e-maskhare.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۸٬۶۱۱ |
 | [بانوی میزبان](markdown/banu-ye-mizban.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۲۶٬۴۷۰ |
 | [بیابان](markdown/biaban.md) | آنتون چخوف، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۳۲٬۴۷۸ |
