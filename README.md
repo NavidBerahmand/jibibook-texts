@@ -95,6 +95,6 @@
 | [بانوی میزبان](markdown/banu-ye-mizban.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۲۶٬۴۷۰ |
 | [بیابان](markdown/biaban.md) | آنتون چخوف، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۳۲٬۳۹۹ |
 | [مردن](markdown/mordan.md) | آرتور شنیتسلر، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۲۶٬۸۱۷ |
-| [عصیان](markdown/osyan.md) | یوزف روت، ترجمهٔ Claude Opus 5.6 | رمان | ۲۹٬۷۸۸ |
+| [عصیان](markdown/osyan.md) | یوزف روت، ترجمهٔ Claude Opus 5.6 | رمان | ۳۰٬۲۳۴ |
 | [رنج‌های ورتر جوان](markdown/ranjha-ye-werther-e-javan.md) | یوهان ولفگانگ گوته، ترجمهٔ Claude Opus 5.6 | رمان | ۳۶٬۸۶۵ |
 | [قمارباز](markdown/ghomarbaz.md) | فئودور داستایوسکی، ترجمهٔ جلال آل‌احمد | رمان | ۵۹٬۴۱۲ |
