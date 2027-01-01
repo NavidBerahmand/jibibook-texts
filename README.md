@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۶۱ کتاب فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۶۲ کتاب فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 61 Persian books, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 62 Persian books, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -16,7 +16,7 @@
 
 کلمه‌ها همان کلمه‌های چاپ‌اند. فقط فاصله، نیم‌فاصله، نشانه‌گذاری و شکل عربی حرف‌ها امروزی شده است. متن را هوش مصنوعی خوانده و با اسکن مقایسه کرده است، پس هنوز ممکن است غلط داشته باشد. اگر غلطی دیدید، در `Issues` بنویسید.
 
-«شب‌های روشن» فرق دارد: از روی اسکن خوانده نشده و مترجم انسانی ندارد. آن را هوش مصنوعی Claude Opus 5.6 از متن روسی ترجمه و یک بار با آن مقایسه کرده است.
+«شب‌های روشن» و «یک اتفاق مسخره» فرق دارند: از روی اسکن خوانده نشده‌اند و مترجم انسانی ندارند. آن‌ها را هوش مصنوعی Claude Opus 5.6 از متن روسی ترجمه و یک بار با آن مقایسه کرده است.
 
 در «گراکوس شکارچی» و «نوشته‌های پراکنده» دو داستان ترجمه‌شده («دیوار» از سارتر و «قصهٔ کدو» از لسکو) به دلیل کپی‌رایت حذف شده و جایشان مشخص است.
 
@@ -91,3 +91,4 @@
 | [صادق ممقلی، داروغهٔ اصفهان](markdown/darughe-ye-esfahan.md) | کاظم مستعان‌السلطان | رمان | ۳۵٬۷۴۹ |
 | [سرگذشت حاجی‌بابای اصفهانی](markdown/haji-baba.md) | جیمز موریه، ترجمهٔ میرزا حبیب اصفهانی | رمان | ۱۱۴٬۴۵۸ |
 | [شب‌های روشن](markdown/shabha-ye-roshan.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۸٬۱۸۴ |
+| [یک اتفاق مسخره](markdown/yek-ettefagh-e-maskhare.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۸٬۴۲۶ |
