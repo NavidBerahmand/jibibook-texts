@@ -91,4 +91,4 @@
 | [صادق ممقلی، داروغهٔ اصفهان](markdown/darughe-ye-esfahan.md) | کاظم مستعان‌السلطان | رمان | ۳۵٬۷۴۹ |
 | [سرگذشت حاجی‌بابای اصفهانی](markdown/haji-baba.md) | جیمز موریه، ترجمهٔ میرزا حبیب اصفهانی | رمان | ۱۱۴٬۴۵۸ |
 | [شب‌های روشن](markdown/shabha-ye-roshan.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۸٬۱۸۴ |
-| [یک اتفاق مسخره](markdown/yek-ettefagh-e-maskhare.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۸٬۴۲۶ |
+| [یک اتفاق مسخره](markdown/yek-ettefagh-e-maskhare.md) | فئودور داستایوسکی، ترجمهٔ Claude Opus 5.6 | داستان بلند | ۱۸٬۴۳۴ |
