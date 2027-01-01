@@ -1,8 +1,8 @@
 # متن‌های کتاب جیبی
 
-متن ۶۸ کتاب فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
+متن ۶۹ کتاب فارسی، خوانده‌شده از روی اسکن کتاب‌ها، برای خواندن، پژوهش و ساختن ابزارهای فارسی. همین کتاب‌ها در [jibibook.com](https://jibibook.com) هم هستند.
 
-*The text of 68 Persian books, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
+*The text of 69 Persian books, read from scans and proofread by AI. We claim no rights in the authors' texts; our own work on them is CC0. Please check the copyright status in your own country.*
 
 ## چه چیزی کجاست
 
@@ -98,3 +98,4 @@
 | [عصیان](markdown/osyan.md) | یوزف روت، ترجمهٔ Claude Opus 5.6 | رمان | ۳۰٬۲۳۴ |
 | [رنج‌های ورتر جوان](markdown/ranjha-ye-werther-e-javan.md) | یوهان ولفگانگ گوته، ترجمهٔ Claude Opus 5.6 | رمان | ۳۶٬۸۶۵ |
 | [قمارباز](markdown/ghomarbaz.md) | فئودور داستایوسکی، ترجمهٔ جلال آل‌احمد | رمان | ۵۹٬۴۱۲ |
+| [تاریخ کامل ایران](markdown/tarikh-e-iran.md) | سر جان ملکم، ترجمهٔ میرزا اسماعیل حیرت | تاریخ | ۲۶۰٬۹۱۸ |
